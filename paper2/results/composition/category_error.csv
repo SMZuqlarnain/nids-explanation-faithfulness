@@ -1,0 +1,220 @@
+dataset,split,model,category,label,n,predicted_attack_rate
+CICIDS2017,test_random,mlp,BENIGN,0,351478,0.011485782893950688
+CICIDS2017,test_random,mlp,Bot,1,397,0.015113350125944584
+CICIDS2017,test_random,mlp,DDoS,1,25550,0.9808219178082191
+CICIDS2017,test_random,mlp,FTP-Patator,1,1352,0.9955621301775148
+CICIDS2017,test_random,mlp,Infiltration,1,7,0.0
+CICIDS2017,test_random,mlp,PortScan,1,32118,0.9515847811196214
+CICIDS2017,test_random,mlp,SSH-Patator,1,1142,0.5542907180385289
+CICIDS2017,test_random,mlp,Web Attack � Brute Force,1,279,0.05734767025089606
+CICIDS2017,test_random,mlp,Web Attack � Sql Injection,1,7,0.0
+CICIDS2017,test_random,mlp,Web Attack � XSS,1,137,0.021897810218978103
+CICIDS2017,test_random,rf,BENIGN,0,351478,0.0007994810486004814
+CICIDS2017,test_random,rf,Bot,1,397,0.8161209068010076
+CICIDS2017,test_random,rf,DDoS,1,25550,0.9997260273972602
+CICIDS2017,test_random,rf,FTP-Patator,1,1352,1.0
+CICIDS2017,test_random,rf,Infiltration,1,7,1.0
+CICIDS2017,test_random,rf,PortScan,1,32118,0.9998131888660564
+CICIDS2017,test_random,rf,SSH-Patator,1,1142,0.999124343257443
+CICIDS2017,test_random,rf,Web Attack � Brute Force,1,279,0.992831541218638
+CICIDS2017,test_random,rf,Web Attack � Sql Injection,1,7,0.5714285714285714
+CICIDS2017,test_random,rf,Web Attack � XSS,1,137,0.9708029197080292
+CICIDS2017,test_random,xgb,BENIGN,0,351478,0.0006117025816694075
+CICIDS2017,test_random,xgb,Bot,1,397,0.7581863979848866
+CICIDS2017,test_random,xgb,DDoS,1,25550,0.9997651663405088
+CICIDS2017,test_random,xgb,FTP-Patator,1,1352,1.0
+CICIDS2017,test_random,xgb,Infiltration,1,7,1.0
+CICIDS2017,test_random,xgb,PortScan,1,32118,0.9999065944330282
+CICIDS2017,test_random,xgb,SSH-Patator,1,1142,0.9982486865148862
+CICIDS2017,test_random,xgb,Web Attack � Brute Force,1,279,1.0
+CICIDS2017,test_random,xgb,Web Attack � Sql Injection,1,7,0.8571428571428571
+CICIDS2017,test_random,xgb,Web Attack � XSS,1,137,0.9927007299270073
+CICIDS2017,test_leakage_controlled,mlp,BENIGN,0,440031,0.000799943640334431
+CICIDS2017,test_leakage_controlled,mlp,DoS GoldenEye,1,10293,0.18099679393762752
+CICIDS2017,test_leakage_controlled,mlp,DoS Hulk,1,231073,0.4133282555729142
+CICIDS2017,test_leakage_controlled,mlp,DoS Slowhttptest,1,5499,0.0
+CICIDS2017,test_leakage_controlled,mlp,DoS slowloris,1,5796,0.08454106280193237
+CICIDS2017,test_leakage_controlled,mlp,Heartbleed,1,11,0.0
+CICIDS2017,test_leakage_controlled,rf,BENIGN,0,440031,4.545134320081994e-06
+CICIDS2017,test_leakage_controlled,rf,DoS GoldenEye,1,10293,0.0052462838822500725
+CICIDS2017,test_leakage_controlled,rf,DoS Hulk,1,231073,0.007032409671402544
+CICIDS2017,test_leakage_controlled,rf,DoS Slowhttptest,1,5499,0.0009092562284051646
+CICIDS2017,test_leakage_controlled,rf,DoS slowloris,1,5796,0.0010351966873706005
+CICIDS2017,test_leakage_controlled,rf,Heartbleed,1,11,0.0
+CICIDS2017,test_leakage_controlled,xgb,BENIGN,0,440031,1.1362835800204986e-05
+CICIDS2017,test_leakage_controlled,xgb,DoS GoldenEye,1,10293,0.09006120664529292
+CICIDS2017,test_leakage_controlled,xgb,DoS Hulk,1,231073,0.05936219290007919
+CICIDS2017,test_leakage_controlled,xgb,DoS Slowhttptest,1,5499,0.0009092562284051646
+CICIDS2017,test_leakage_controlled,xgb,DoS slowloris,1,5796,0.010006901311249138
+CICIDS2017,test_leakage_controlled,xgb,Heartbleed,1,11,0.0
+CSE-CIC-IDS2018,test_random,mlp,Benign,0,2610318,0.003814477776270937
+CSE-CIC-IDS2018,test_random,mlp,Bot,1,52539,0.9986866898875121
+CSE-CIC-IDS2018,test_random,mlp,Brute Force -Web,1,122,0.01639344262295082
+CSE-CIC-IDS2018,test_random,mlp,Brute Force -XSS,1,61,0.01639344262295082
+CSE-CIC-IDS2018,test_random,mlp,DDOS attack-HOIC,1,136532,0.9999780271291712
+CSE-CIC-IDS2018,test_random,mlp,DDOS attack-LOIC-UDP,1,320,0.990625
+CSE-CIC-IDS2018,test_random,mlp,DDoS attacks-LOIC-HTTP,1,115459,0.975636373084818
+CSE-CIC-IDS2018,test_random,mlp,DoS attacks-GoldenEye,1,8265,0.999395039322444
+CSE-CIC-IDS2018,test_random,mlp,DoS attacks-Hulk,1,92806,1.0
+CSE-CIC-IDS2018,test_random,mlp,DoS attacks-SlowHTTPTest,1,68044,1.0
+CSE-CIC-IDS2018,test_random,mlp,DoS attacks-Slowloris,1,1978,0.9898887765419616
+CSE-CIC-IDS2018,test_random,mlp,FTP-BruteForce,1,108628,1.0
+CSE-CIC-IDS2018,test_random,mlp,Infilteration,1,10924,0.001739289637495423
+CSE-CIC-IDS2018,test_random,mlp,SQL Injection,1,18,0.0
+CSE-CIC-IDS2018,test_random,mlp,SSH-Bruteforce,1,20655,1.0
+CSE-CIC-IDS2018,test_random,rf,Benign,0,2610318,0.0004957250419297572
+CSE-CIC-IDS2018,test_random,rf,Bot,1,52539,0.9957555339842783
+CSE-CIC-IDS2018,test_random,rf,Brute Force -Web,1,122,0.5163934426229508
+CSE-CIC-IDS2018,test_random,rf,Brute Force -XSS,1,61,0.639344262295082
+CSE-CIC-IDS2018,test_random,rf,DDOS attack-HOIC,1,136532,0.9987182492016523
+CSE-CIC-IDS2018,test_random,rf,DDOS attack-LOIC-UDP,1,320,1.0
+CSE-CIC-IDS2018,test_random,rf,DDoS attacks-LOIC-HTTP,1,115459,0.9896586667128591
+CSE-CIC-IDS2018,test_random,rf,DoS attacks-GoldenEye,1,8265,0.9992740471869328
+CSE-CIC-IDS2018,test_random,rf,DoS attacks-Hulk,1,92806,1.0
+CSE-CIC-IDS2018,test_random,rf,DoS attacks-SlowHTTPTest,1,68044,0.9192728234671683
+CSE-CIC-IDS2018,test_random,rf,DoS attacks-Slowloris,1,1978,0.9989888776541962
+CSE-CIC-IDS2018,test_random,rf,FTP-BruteForce,1,108628,0.9899473432264241
+CSE-CIC-IDS2018,test_random,rf,Infilteration,1,10924,0.009337239106554375
+CSE-CIC-IDS2018,test_random,rf,SQL Injection,1,18,0.5
+CSE-CIC-IDS2018,test_random,rf,SSH-Bruteforce,1,20655,0.9990317114500121
+CSE-CIC-IDS2018,test_random,xgb,Benign,0,2610318,4.597141037988475e-05
+CSE-CIC-IDS2018,test_random,xgb,Bot,1,52539,0.9996002969222862
+CSE-CIC-IDS2018,test_random,xgb,Brute Force -Web,1,122,0.47540983606557374
+CSE-CIC-IDS2018,test_random,xgb,Brute Force -XSS,1,61,0.5737704918032787
+CSE-CIC-IDS2018,test_random,xgb,DDOS attack-HOIC,1,136532,1.0
+CSE-CIC-IDS2018,test_random,xgb,DDOS attack-LOIC-UDP,1,320,1.0
+CSE-CIC-IDS2018,test_random,xgb,DDoS attacks-LOIC-HTTP,1,115459,0.9998527615863639
+CSE-CIC-IDS2018,test_random,xgb,DoS attacks-GoldenEye,1,8265,1.0
+CSE-CIC-IDS2018,test_random,xgb,DoS attacks-Hulk,1,92806,1.0
+CSE-CIC-IDS2018,test_random,xgb,DoS attacks-SlowHTTPTest,1,68044,1.0
+CSE-CIC-IDS2018,test_random,xgb,DoS attacks-Slowloris,1,1978,0.9994944388270981
+CSE-CIC-IDS2018,test_random,xgb,FTP-BruteForce,1,108628,1.0
+CSE-CIC-IDS2018,test_random,xgb,Infilteration,1,10924,0.007872574148663493
+CSE-CIC-IDS2018,test_random,xgb,SQL Injection,1,18,0.3888888888888889
+CSE-CIC-IDS2018,test_random,xgb,SSH-Bruteforce,1,20655,1.0
+CSE-CIC-IDS2018,test_leakage_controlled,mlp,Benign,0,238037,0.0009620353138377647
+CSE-CIC-IDS2018,test_leakage_controlled,mlp,Infilteration,1,93063,0.0027723155281905807
+CSE-CIC-IDS2018,test_leakage_controlled,rf,Benign,0,238037,0.0003822935089922995
+CSE-CIC-IDS2018,test_leakage_controlled,rf,Infilteration,1,93063,0.009821303847930972
+CSE-CIC-IDS2018,test_leakage_controlled,xgb,Benign,0,238037,0.0004999222809899301
+CSE-CIC-IDS2018,test_leakage_controlled,xgb,Infilteration,1,93063,0.007425077635580198
+UNSW-NB15,test_random,mlp,Analysis,1,2000,0.7565
+UNSW-NB15,test_random,mlp,Backdoor,1,1746,0.9782359679266895
+UNSW-NB15,test_random,mlp,DoS,1,12264,0.9703196347031964
+UNSW-NB15,test_random,mlp,Exploits,1,33393,0.956398047494984
+UNSW-NB15,test_random,mlp,Fuzzers,1,18184,0.2684777826660801
+UNSW-NB15,test_random,mlp,Generic,1,40000,0.998725
+UNSW-NB15,test_random,mlp,Normal,0,56000,0.027428571428571427
+UNSW-NB15,test_random,mlp,Reconnaissance,1,10491,0.8910494709751215
+UNSW-NB15,test_random,mlp,Shellcode,1,1133,0.8508384819064431
+UNSW-NB15,test_random,mlp,Worms,1,130,0.9769230769230769
+UNSW-NB15,test_random,rf,Analysis,1,2000,0.7345
+UNSW-NB15,test_random,rf,Backdoor,1,1746,0.983963344788087
+UNSW-NB15,test_random,rf,DoS,1,12264,0.9795335942596216
+UNSW-NB15,test_random,rf,Exploits,1,33393,0.9661306261791394
+UNSW-NB15,test_random,rf,Fuzzers,1,18184,0.2532996040475143
+UNSW-NB15,test_random,rf,Generic,1,40000,0.9988
+UNSW-NB15,test_random,rf,Normal,0,56000,0.019892857142857143
+UNSW-NB15,test_random,rf,Reconnaissance,1,10491,0.9754074921361167
+UNSW-NB15,test_random,rf,Shellcode,1,1133,0.8578993821712269
+UNSW-NB15,test_random,rf,Worms,1,130,0.9538461538461539
+UNSW-NB15,test_random,xgb,Analysis,1,2000,0.735
+UNSW-NB15,test_random,xgb,Backdoor,1,1746,0.9862542955326461
+UNSW-NB15,test_random,xgb,DoS,1,12264,0.9795335942596216
+UNSW-NB15,test_random,xgb,Exploits,1,33393,0.967777677956458
+UNSW-NB15,test_random,xgb,Fuzzers,1,18184,0.2558293004839419
+UNSW-NB15,test_random,xgb,Generic,1,40000,0.998925
+UNSW-NB15,test_random,xgb,Normal,0,56000,0.024285714285714285
+UNSW-NB15,test_random,xgb,Reconnaissance,1,10491,0.9828424363740349
+UNSW-NB15,test_random,xgb,Shellcode,1,1133,0.8252427184466019
+UNSW-NB15,test_random,xgb,Worms,1,130,0.9923076923076923
+UNSW-NB15,test_leakage_controlled,mlp,Analysis,1,2000,0.7565
+UNSW-NB15,test_leakage_controlled,mlp,Backdoor,1,1746,0.9782359679266895
+UNSW-NB15,test_leakage_controlled,mlp,DoS,1,12264,0.9703196347031964
+UNSW-NB15,test_leakage_controlled,mlp,Exploits,1,33393,0.956398047494984
+UNSW-NB15,test_leakage_controlled,mlp,Fuzzers,1,18184,0.2684777826660801
+UNSW-NB15,test_leakage_controlled,mlp,Generic,1,40000,0.998725
+UNSW-NB15,test_leakage_controlled,mlp,Normal,0,56000,0.027428571428571427
+UNSW-NB15,test_leakage_controlled,mlp,Reconnaissance,1,10491,0.8910494709751215
+UNSW-NB15,test_leakage_controlled,mlp,Shellcode,1,1133,0.8508384819064431
+UNSW-NB15,test_leakage_controlled,mlp,Worms,1,130,0.9769230769230769
+UNSW-NB15,test_leakage_controlled,rf,Analysis,1,2000,0.7345
+UNSW-NB15,test_leakage_controlled,rf,Backdoor,1,1746,0.983963344788087
+UNSW-NB15,test_leakage_controlled,rf,DoS,1,12264,0.9795335942596216
+UNSW-NB15,test_leakage_controlled,rf,Exploits,1,33393,0.9661306261791394
+UNSW-NB15,test_leakage_controlled,rf,Fuzzers,1,18184,0.2532996040475143
+UNSW-NB15,test_leakage_controlled,rf,Generic,1,40000,0.9988
+UNSW-NB15,test_leakage_controlled,rf,Normal,0,56000,0.019892857142857143
+UNSW-NB15,test_leakage_controlled,rf,Reconnaissance,1,10491,0.9754074921361167
+UNSW-NB15,test_leakage_controlled,rf,Shellcode,1,1133,0.8578993821712269
+UNSW-NB15,test_leakage_controlled,rf,Worms,1,130,0.9538461538461539
+UNSW-NB15,test_leakage_controlled,xgb,Analysis,1,2000,0.735
+UNSW-NB15,test_leakage_controlled,xgb,Backdoor,1,1746,0.9862542955326461
+UNSW-NB15,test_leakage_controlled,xgb,DoS,1,12264,0.9795335942596216
+UNSW-NB15,test_leakage_controlled,xgb,Exploits,1,33393,0.967777677956458
+UNSW-NB15,test_leakage_controlled,xgb,Fuzzers,1,18184,0.2558293004839419
+UNSW-NB15,test_leakage_controlled,xgb,Generic,1,40000,0.998925
+UNSW-NB15,test_leakage_controlled,xgb,Normal,0,56000,0.024285714285714285
+UNSW-NB15,test_leakage_controlled,xgb,Reconnaissance,1,10491,0.9828424363740349
+UNSW-NB15,test_leakage_controlled,xgb,Shellcode,1,1133,0.8252427184466019
+UNSW-NB15,test_leakage_controlled,xgb,Worms,1,130,0.9923076923076923
+ToN-IoT,test_random,mlp,backdoor,1,4191,1.0
+ToN-IoT,test_random,mlp,ddos,1,4056,0.9911242603550295
+ToN-IoT,test_random,mlp,dos,1,3756,0.9992012779552716
+ToN-IoT,test_random,mlp,injection,1,4064,0.999753937007874
+ToN-IoT,test_random,mlp,mitm,1,234,0.9957264957264957
+ToN-IoT,test_random,mlp,normal,0,8918,0.02848172235927338
+ToN-IoT,test_random,mlp,password,1,4013,1.0
+ToN-IoT,test_random,mlp,ransomware,1,3559,0.9983141331834785
+ToN-IoT,test_random,mlp,scanning,1,3958,1.0
+ToN-IoT,test_random,mlp,xss,1,3909,0.9997441800972116
+ToN-IoT,test_random,rf,backdoor,1,4191,0.9997613934621808
+ToN-IoT,test_random,rf,ddos,1,4056,0.9948224852071006
+ToN-IoT,test_random,rf,dos,1,3756,0.998136315228967
+ToN-IoT,test_random,rf,injection,1,4064,0.999261811023622
+ToN-IoT,test_random,rf,mitm,1,234,0.9444444444444444
+ToN-IoT,test_random,rf,normal,0,8918,0.00358824848620767
+ToN-IoT,test_random,rf,password,1,4013,0.9997508098679292
+ToN-IoT,test_random,rf,ransomware,1,3559,1.0
+ToN-IoT,test_random,rf,scanning,1,3958,0.9994946942900454
+ToN-IoT,test_random,rf,xss,1,3909,0.9989767203888462
+ToN-IoT,test_random,xgb,backdoor,1,4191,1.0
+ToN-IoT,test_random,xgb,ddos,1,4056,0.9977810650887574
+ToN-IoT,test_random,xgb,dos,1,3756,0.9997337593184239
+ToN-IoT,test_random,xgb,injection,1,4064,1.0
+ToN-IoT,test_random,xgb,mitm,1,234,0.9487179487179487
+ToN-IoT,test_random,xgb,normal,0,8918,0.004821708903341556
+ToN-IoT,test_random,xgb,password,1,4013,0.9997508098679292
+ToN-IoT,test_random,xgb,ransomware,1,3559,1.0
+ToN-IoT,test_random,xgb,scanning,1,3958,0.9997473471450228
+ToN-IoT,test_random,xgb,xss,1,3909,0.9994883601944231
+ToN-IoT,test_leakage_controlled,mlp,backdoor,1,4191,1.0
+ToN-IoT,test_leakage_controlled,mlp,ddos,1,4056,0.9911242603550295
+ToN-IoT,test_leakage_controlled,mlp,dos,1,3756,0.9992012779552716
+ToN-IoT,test_leakage_controlled,mlp,injection,1,4064,0.999753937007874
+ToN-IoT,test_leakage_controlled,mlp,mitm,1,234,0.9957264957264957
+ToN-IoT,test_leakage_controlled,mlp,normal,0,8918,0.02848172235927338
+ToN-IoT,test_leakage_controlled,mlp,password,1,4013,1.0
+ToN-IoT,test_leakage_controlled,mlp,ransomware,1,3559,0.9983141331834785
+ToN-IoT,test_leakage_controlled,mlp,scanning,1,3958,1.0
+ToN-IoT,test_leakage_controlled,mlp,xss,1,3909,0.9997441800972116
+ToN-IoT,test_leakage_controlled,rf,backdoor,1,4191,0.9997613934621808
+ToN-IoT,test_leakage_controlled,rf,ddos,1,4056,0.9948224852071006
+ToN-IoT,test_leakage_controlled,rf,dos,1,3756,0.998136315228967
+ToN-IoT,test_leakage_controlled,rf,injection,1,4064,0.999261811023622
+ToN-IoT,test_leakage_controlled,rf,mitm,1,234,0.9444444444444444
+ToN-IoT,test_leakage_controlled,rf,normal,0,8918,0.00358824848620767
+ToN-IoT,test_leakage_controlled,rf,password,1,4013,0.9997508098679292
+ToN-IoT,test_leakage_controlled,rf,ransomware,1,3559,1.0
+ToN-IoT,test_leakage_controlled,rf,scanning,1,3958,0.9994946942900454
+ToN-IoT,test_leakage_controlled,rf,xss,1,3909,0.9989767203888462
+ToN-IoT,test_leakage_controlled,xgb,backdoor,1,4191,1.0
+ToN-IoT,test_leakage_controlled,xgb,ddos,1,4056,0.9977810650887574
+ToN-IoT,test_leakage_controlled,xgb,dos,1,3756,0.9997337593184239
+ToN-IoT,test_leakage_controlled,xgb,injection,1,4064,1.0
+ToN-IoT,test_leakage_controlled,xgb,mitm,1,234,0.9487179487179487
+ToN-IoT,test_leakage_controlled,xgb,normal,0,8918,0.004821708903341556
+ToN-IoT,test_leakage_controlled,xgb,password,1,4013,0.9997508098679292
+ToN-IoT,test_leakage_controlled,xgb,ransomware,1,3559,1.0
+ToN-IoT,test_leakage_controlled,xgb,scanning,1,3958,0.9997473471450228
+ToN-IoT,test_leakage_controlled,xgb,xss,1,3909,0.9994883601944231

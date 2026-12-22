@@ -1,0 +1,10 @@
+{
+  "seed": 123,
+  "donors": 8,
+  "k": [
+    5,
+    10
+  ],
+  "method": "training donor replacement; absolute attribution ranking",
+  "limitation": "Marginal replacement can violate feature dependencies."
+}

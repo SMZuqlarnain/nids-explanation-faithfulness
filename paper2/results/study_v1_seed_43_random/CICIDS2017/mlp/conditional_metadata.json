@@ -1,0 +1,16 @@
+{
+  "run_name": "study_v1_seed_43_random",
+  "dataset": "CICIDS2017",
+  "model": "mlp",
+  "pool": 2048,
+  "donors": 8,
+  "k": 10,
+  "random_sets": 5,
+  "group_categorical": false,
+  "seed": 123,
+  "pool_n": 2048,
+  "scale": "training 10\u201390 percentile span with standard deviation fallback",
+  "range_constraints": 6,
+  "inferred_onehot_groups": 0,
+  "limitation": "Nearest-neighbor conditioning is approximate; protocol validity is unverified."
+}

@@ -1,0 +1,31 @@
+{
+  "dataset": "CICIDS2017",
+  "model": "mlp",
+  "seed": 42,
+  "per_class": 2,
+  "pairs": 2,
+  "attack": "pgd_eps0p02",
+  "background": 16,
+  "holdout": 128,
+  "permutations": 2,
+  "lime_samples": 500,
+  "repeats": 2,
+  "top_k": 10,
+  "run_name": "pilot",
+  "features": 70,
+  "background_n": 16,
+  "holdout_n": 128,
+  "observations": 8,
+  "elapsed_seconds": 5.655191421508789,
+  "versions": {
+    "shap": "0.51.0",
+    "lime": "0.2.0.1",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.9.1"
+  },
+  "scale": "attack_probability",
+  "shap_method": "permutation_interventional",
+  "stability": "repeat seeds on identical inputs",
+  "lime_fidelity": "weighted empirical training holdout",
+  "limitations": "Independent feature masking and LIME neighborhoods may violate dependencies."
+}

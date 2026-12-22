@@ -1,0 +1,17 @@
+{
+  "run_name": "study_v1_seed_43_random",
+  "dataset": "ToN-IoT",
+  "model": "rf",
+  "pool": 2048,
+  "donors": 8,
+  "k": 10,
+  "random_sets": 5,
+  "group_categorical": true,
+  "seed": 123,
+  "pool_n": 2048,
+  "scale": "training 10\u201390 percentile span with standard deviation fallback",
+  "range_constraints": 0,
+  "inferred_onehot_groups": 26,
+  "limitation": "Nearest-neighbor conditioning is approximate; protocol validity is unverified.",
+  "reused_from": "C:\\Users\\syeds\\Desktop\\Thesis_Research\\paper2\\results\\study_v1_seed_43_random\\ToN-IoT\\rf"
+}

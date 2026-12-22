@@ -1,0 +1,13 @@
+{
+  "run_name": "exploratory_random_v2",
+  "dataset": "CICIDS2017",
+  "model": "mlp",
+  "pool": 512,
+  "donors": 4,
+  "k": 10,
+  "random_sets": 5,
+  "seed": 123,
+  "pool_n": 512,
+  "scale": "training 10\u201390 percentile span with standard deviation fallback",
+  "limitation": "Nearest-neighbor conditioning is approximate; protocol validity is unverified."
+}

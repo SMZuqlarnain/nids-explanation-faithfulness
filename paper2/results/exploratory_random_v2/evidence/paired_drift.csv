@@ -1,0 +1,13 @@
+dataset,model,method,status,metric,n,n_clusters,mean,low,high
+CICIDS2017,mlp,lime,evasion,top_k_jaccard,2,2,0.653069153069153,0.6317016317016316,0.6744366744366744
+CICIDS2017,mlp,lime,evasion,attribution_l1_change,2,2,1.7721721753148127,1.7629867827488859,1.7813575678807398
+CICIDS2017,mlp,lime,evasion,probability_change,2,2,-0.9999998229358482,-1.0,-0.9999996458716964
+CICIDS2017,mlp,lime,still_detected,top_k_jaccard,3,3,0.6407666407666408,0.5811965811965812,0.7171717171717171
+CICIDS2017,mlp,lime,still_detected,attribution_l1_change,3,3,1.601174666554554,1.4472511854665664,1.813125840786068
+CICIDS2017,mlp,lime,still_detected,probability_change,3,3,0.0,0.0,0.0
+CICIDS2017,mlp,shap,evasion,top_k_jaccard,2,2,0.22549019607843135,0.20098039215686272,0.25
+CICIDS2017,mlp,shap,evasion,attribution_l1_change,2,2,1.6654210288190936,1.47287917674013,1.8579628808980573
+CICIDS2017,mlp,shap,evasion,probability_change,2,2,-0.9999998229358482,-1.0,-0.9999996458716964
+CICIDS2017,mlp,shap,still_detected,top_k_jaccard,3,3,0.5160765160765161,0.42857142857142855,0.5811965811965812
+CICIDS2017,mlp,shap,still_detected,attribution_l1_change,3,3,1.1341409360214711,1.0391419807244093,1.2860220470932102
+CICIDS2017,mlp,shap,still_detected,probability_change,3,3,0.0,0.0,0.0

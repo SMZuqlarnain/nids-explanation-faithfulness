@@ -1,0 +1,13 @@
+{
+  "seed": 123,
+  "donors": 32,
+  "random_repeats": 10,
+  "k": [
+    5,
+    10,
+    20
+  ],
+  "method": "training donor replacement; absolute attribution ranking",
+  "limitation": "Marginal replacement can violate feature dependencies.",
+  "reused_from": "C:\\Users\\syeds\\Desktop\\Thesis_Research\\paper2\\results\\study_v1_seed_44_random\\UNSW-NB15\\xgb"
+}

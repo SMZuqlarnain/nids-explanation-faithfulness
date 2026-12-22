@@ -1,0 +1,7 @@
+dataset,model,method,status,metric,n,n_clusters,mean,low,high
+CICIDS2017,mlp,lime,still_detected,top_k_jaccard,1,1,0.5476190476190476,,
+CICIDS2017,mlp,lime,still_detected,attribution_l1_change,1,1,2.154605535518623,,
+CICIDS2017,mlp,lime,still_detected,probability_change,1,1,0.0,,
+CICIDS2017,mlp,shap,still_detected,top_k_jaccard,1,1,0.4358974358974359,,
+CICIDS2017,mlp,shap,still_detected,attribution_l1_change,1,1,1.2434412818850769,,
+CICIDS2017,mlp,shap,still_detected,probability_change,1,1,0.0,,

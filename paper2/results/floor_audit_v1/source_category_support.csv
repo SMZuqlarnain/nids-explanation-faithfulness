@@ -1,0 +1,54 @@
+dataset,source,category,rows
+CICIDS2017,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,DDoS,128027
+CICIDS2017,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,BENIGN,97718
+CICIDS2017,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,PortScan,158930
+CICIDS2017,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,BENIGN,127537
+CICIDS2017,Friday-WorkingHours-Morning.pcap_ISCX.csv,BENIGN,189067
+CICIDS2017,Friday-WorkingHours-Morning.pcap_ISCX.csv,Bot,1966
+CICIDS2017,Monday-WorkingHours.pcap_ISCX.csv,BENIGN,529918
+CICIDS2017,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,BENIGN,288566
+CICIDS2017,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Infiltration,36
+CICIDS2017,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,BENIGN,168186
+CICIDS2017,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Web Attack ï¿½ Brute Force,1507
+CICIDS2017,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Web Attack ï¿½ XSS,652
+CICIDS2017,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Web Attack ï¿½ Sql Injection,21
+CICIDS2017,Tuesday-WorkingHours.pcap_ISCX.csv,BENIGN,432074
+CICIDS2017,Tuesday-WorkingHours.pcap_ISCX.csv,FTP-Patator,7938
+CICIDS2017,Tuesday-WorkingHours.pcap_ISCX.csv,SSH-Patator,5897
+CICIDS2017,Wednesday-workingHours.pcap_ISCX.csv,DoS Hulk,231073
+CICIDS2017,Wednesday-workingHours.pcap_ISCX.csv,BENIGN,440031
+CICIDS2017,Wednesday-workingHours.pcap_ISCX.csv,DoS slowloris,5796
+CICIDS2017,Wednesday-workingHours.pcap_ISCX.csv,DoS Slowhttptest,5499
+CICIDS2017,Wednesday-workingHours.pcap_ISCX.csv,DoS GoldenEye,10293
+CICIDS2017,Wednesday-workingHours.pcap_ISCX.csv,Heartbleed,11
+CSE-CIC-IDS2018,02-14-2018.csv,FTP-BruteForce,193360
+CSE-CIC-IDS2018,02-14-2018.csv,SSH-Bruteforce,187589
+CSE-CIC-IDS2018,02-14-2018.csv,Benign,667626
+CSE-CIC-IDS2018,02-15-2018.csv,Benign,996077
+CSE-CIC-IDS2018,02-15-2018.csv,DoS attacks-GoldenEye,41508
+CSE-CIC-IDS2018,02-15-2018.csv,DoS attacks-Slowloris,10990
+CSE-CIC-IDS2018,02-16-2018.csv,DoS attacks-Hulk,461912
+CSE-CIC-IDS2018,02-16-2018.csv,DoS attacks-SlowHTTPTest,139890
+CSE-CIC-IDS2018,02-16-2018.csv,Benign,446772
+CSE-CIC-IDS2018,02-16-2018.csv,Label,1
+CSE-CIC-IDS2018,02-20-2018.csv,DDoS attacks-LOIC-HTTP,576191
+CSE-CIC-IDS2018,02-20-2018.csv,Benign,7372557
+CSE-CIC-IDS2018,02-21-2018.csv,DDOS attack-HOIC,686012
+CSE-CIC-IDS2018,02-21-2018.csv,Benign,360833
+CSE-CIC-IDS2018,02-21-2018.csv,DDOS attack-LOIC-UDP,1730
+CSE-CIC-IDS2018,02-22-2018.csv,Benign,1048213
+CSE-CIC-IDS2018,02-22-2018.csv,Brute Force -Web,249
+CSE-CIC-IDS2018,02-22-2018.csv,Brute Force -XSS,79
+CSE-CIC-IDS2018,02-22-2018.csv,SQL Injection,34
+CSE-CIC-IDS2018,02-23-2018.csv,Benign,1048009
+CSE-CIC-IDS2018,02-23-2018.csv,Brute Force -Web,362
+CSE-CIC-IDS2018,02-23-2018.csv,Brute Force -XSS,151
+CSE-CIC-IDS2018,02-23-2018.csv,SQL Injection,53
+CSE-CIC-IDS2018,02-28-2018.csv,Benign,544200
+CSE-CIC-IDS2018,02-28-2018.csv,Label,33
+CSE-CIC-IDS2018,02-28-2018.csv,Infilteration,68871
+CSE-CIC-IDS2018,03-01-2018.csv,Benign,238037
+CSE-CIC-IDS2018,03-01-2018.csv,Infilteration,93063
+CSE-CIC-IDS2018,03-01-2018.csv,Label,25
+CSE-CIC-IDS2018,03-02-2018.csv,Bot,286191
+CSE-CIC-IDS2018,03-02-2018.csv,Benign,762384

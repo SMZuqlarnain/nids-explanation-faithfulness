@@ -1,0 +1,32 @@
+{
+  "dataset": "CSE-CIC-IDS2018",
+  "model": "xgb",
+  "seed": 42,
+  "per_class": 1,
+  "pairs": 1,
+  "attack": "pgd_eps0p02",
+  "background": 16,
+  "holdout": 128,
+  "permutations": 1,
+  "lime_samples": 300,
+  "repeats": 2,
+  "top_k": 10,
+  "run_name": "smoke",
+  "features": 72,
+  "background_n": 16,
+  "holdout_n": 128,
+  "observations": 4,
+  "restored_probability_max_error": 0.0,
+  "elapsed_seconds": 5.783128261566162,
+  "versions": {
+    "shap": "0.51.0",
+    "lime": "0.2.0.1",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.9.1"
+  },
+  "scale": "attack_probability",
+  "shap_method": "permutation_interventional",
+  "stability": "repeat seeds on identical inputs",
+  "lime_fidelity": "weighted empirical training holdout",
+  "limitations": "Independent feature masking and LIME neighborhoods may violate dependencies."
+}

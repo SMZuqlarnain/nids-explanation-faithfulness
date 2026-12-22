@@ -1,0 +1,10 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "complete": true,
+  "missing": [],
+  "note": "Across-seed SD is descriptive; the same flows recur across seeds."
+}

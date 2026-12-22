@@ -1,0 +1,6 @@
+{
+  "seed": 42,
+  "bootstrap": 2000,
+  "interval": "95% percentile bootstrap over exact-duplicate groups; conditional on frozen models and sample",
+  "warning": "Feature replacement is a diagnostic and may violate feature dependencies."
+}

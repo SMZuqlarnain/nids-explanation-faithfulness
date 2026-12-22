@@ -1,0 +1,12 @@
+data/raw/
+*.parquet
+*.joblib
+*.pt
+*.pkl
+*.npy
+*.npz
+.venv/
+__pycache__/
+*.docx
+*.pdf
+*.md.tmp

@@ -1,0 +1,13 @@
+dataset,model,condition,method,k,contrast,n,n_clusters,mean,low,high
+CICIDS2017,mlp,clean,lime,10,top_minus_random,2,2,0.09237684540070937,-0.1641465988746138,0.34890028967603254
+CICIDS2017,mlp,clean,lime,10,top_minus_bottom,2,2,0.22175120105762117,0.0304389670491218,0.41306343506612053
+CICIDS2017,mlp,clean,shap,10,top_minus_random,2,2,0.27687052705992665,0.027614725648122895,0.5261263284717304
+CICIDS2017,mlp,clean,shap,10,top_minus_bottom,2,2,0.40624488285876764,0.09177787132206935,0.7207118943954659
+CICIDS2017,mlp,paired_clean,lime,10,top_minus_random,1,1,-0.07216970664667116,,
+CICIDS2017,mlp,paired_clean,lime,10,top_minus_bottom,1,1,0.16985910199582574,,
+CICIDS2017,mlp,paired_clean,shap,10,top_minus_random,1,1,0.5390167777803325,,
+CICIDS2017,mlp,paired_clean,shap,10,top_minus_bottom,1,1,0.7810455864228294,,
+CICIDS2017,mlp,pgd_eps0p02,lime,10,top_minus_random,1,1,0.4211574530900481,,
+CICIDS2017,mlp,pgd_eps0p02,lime,10,top_minus_bottom,1,1,0.730243578862428,,
+CICIDS2017,mlp,pgd_eps0p02,shap,10,top_minus_random,1,1,0.6703929447190193,,
+CICIDS2017,mlp,pgd_eps0p02,shap,10,top_minus_bottom,1,1,0.8545405601330656,,

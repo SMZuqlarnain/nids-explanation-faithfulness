@@ -1,0 +1,6 @@
+{
+  "seed": 123,
+  "bootstrap": 500,
+  "interval": "95% percentile bootstrap over flows; conditional on frozen models and sample",
+  "warning": "Feature replacement is a diagnostic and may violate feature dependencies."
+}

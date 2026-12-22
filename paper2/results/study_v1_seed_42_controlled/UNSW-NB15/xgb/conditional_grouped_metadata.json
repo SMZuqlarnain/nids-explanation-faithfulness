@@ -1,0 +1,16 @@
+{
+  "run_name": "study_v1_seed_42_controlled",
+  "dataset": "UNSW-NB15",
+  "model": "xgb",
+  "pool": 2048,
+  "donors": 8,
+  "k": 10,
+  "random_sets": 5,
+  "group_categorical": true,
+  "seed": 123,
+  "pool_n": 2048,
+  "scale": "training 10\u201390 percentile span with standard deviation fallback",
+  "range_constraints": 0,
+  "inferred_onehot_groups": 6,
+  "limitation": "Nearest-neighbor conditioning is approximate; protocol validity is unverified."
+}
